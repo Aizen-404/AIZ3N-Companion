@@ -2,86 +2,241 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fillViewport="true">
+    android:background="#0B0B12"
+    android:fillViewport="true"
+    android:clipToPadding="false">
 
     <LinearLayout
         android:id="@+id/content"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="center_horizontal"
         android:orientation="vertical"
-        android:paddingHorizontal="20dp"
-        android:paddingTop="20dp"
-        android:paddingBottom="28dp">
+        android:paddingStart="20dp"
+        android:paddingTop="26dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="30dp">
+
+        <!-- AIZ3N identity: replaces the old Overlay Browser / floating-resizable intro. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="#26163B"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="A"
+                    android:textColor="#D8B4FE"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:letterSpacing="0.12"
+                    android:text="AIZ3N"
+                    android:textColor="#F4F0FA"
+                    android:textSize="21sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:letterSpacing="0.16"
+                    android:text="COMPANION"
+                    android:textColor="#A78BFA"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/app_name"
-            android:textColor="@color/text"
-            android:textSize="24sp"
+            android:layout_marginTop="28dp"
+            android:text="WORKSPACE"
+            android:textColor="#8F879D"
+            android:textSize="11sp"
+            android:letterSpacing="0.16"
             android:textStyle="bold" />
 
+        <Button
+            android:id="@+id/btn_start"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/accent"
+            android:elevation="2dp"
+            android:text="Open floating window"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_stop"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#211A2B"
+            android:text="@string/stop_overlay"
+            android:textAllCaps="false"
+            android:textColor="#D8CBE8"
+            android:textSize="14sp" />
+
         <TextView
-            style="@style/Body"
-            android:text="@string/subtitle" />
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="ACCESS"
+            android:textColor="#8F879D"
+            android:textSize="11sp"
+            android:letterSpacing="0.16"
+            android:textStyle="bold" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:orientation="horizontal">
-
-            <Button
-                android:id="@+id/btn_start"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:backgroundTint="@color/accent"
-                android:text="@string/start_overlay"
-                android:textColor="#FFFFFFFF" />
-
-            <Button
-                android:id="@+id/btn_stop"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="10dp"
-                android:layout_weight="1"
-                android:text="@string/stop_overlay" />
-        </LinearLayout>
-
-        <LinearLayout style="@style/Card">
+            android:layout_marginTop="9dp"
+            android:background="#15141D"
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
-                android:text="@string/permissions" />
+                android:text="@string/permissions"
+                android:textColor="#F0EAF7" />
 
             <TextView
                 android:id="@+id/perm_overlay"
-                style="@style/Body" />
+                style="@style/Body"
+                android:layout_marginTop="8dp"
+                android:textColor="#B9B1C5" />
 
             <Button
                 android:id="@+id/btn_perm_overlay"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/perm_overlay_grant" />
+                android:layout_height="40dp"
+                android:layout_marginTop="3dp"
+                android:backgroundTint="#2B2038"
+                android:text="@string/perm_overlay_grant"
+                android:textAllCaps="false"
+                android:textColor="#D8B4FE" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="#292431" />
 
             <TextView
                 android:id="@+id/perm_notif"
-                style="@style/Body" />
+                style="@style/Body"
+                android:textColor="#B9B1C5" />
 
             <Button
                 android:id="@+id/btn_perm_notif"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="@string/perm_notif_grant" />
+                android:layout_height="40dp"
+                android:layout_marginTop="3dp"
+                android:backgroundTint="#2B2038"
+                android:text="@string/perm_notif_grant"
+                android:textAllCaps="false"
+                android:textColor="#D8B4FE" />
         </LinearLayout>
 
-        <LinearLayout style="@style/Card">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="CONNECTION"
+            android:textColor="#8F879D"
+            android:textSize="11sp"
+            android:letterSpacing="0.16"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:background="#15141D"
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <TextView
                 style="@style/CardTitle"
-                android:text="@string/home_page" />
+                android:text="Agent endpoint"
+                android:textColor="#F0EAF7" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/home_url"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#76509A"
+                    android:hint="127.0.0.1:39481"
+                    android:importantForAutofill="no"
+                    android:inputType="textUri"
+                    android:paddingHorizontal="10dp"
+                    android:singleLine="true"
+                    android:textColor="#F4F0FA"
+                    android:textColorHint="#777080"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btn_save_home"
+                    android:layout_width="wrap_content"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="8dp"
+                    android:backgroundTint="#2B2038"
+                    android:text="@string/save"
+                    android:textAllCaps="false"
+                    android:textColor="#D8B4FE" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="APPEARANCE"
+            android:textColor="#8F879D"
+            android:textSize="11sp"
+            android:letterSpacing="0.16"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:background="#15141D"
+            android:orientation="vertical"
+            android:padding="16dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -89,67 +244,38 @@
                 android:gravity="center_vertical"
                 android:orientation="horizontal">
 
-                <EditText
-                    android:id="@+id/home_url"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:importantForAutofill="no"
-                    android:inputType="textUri"
-                    android:singleLine="true"
-                    android:textColor="@color/text" />
-
-                <Button
-                    android:id="@+id/btn_save_home"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/save" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <LinearLayout style="@style/Card">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal">
-
                 <TextView
                     style="@style/CardTitle"
                     android:layout_width="0dp"
                     android:layout_weight="1"
-                    android:text="@string/window_opacity" />
+                    android:text="@string/window_opacity"
+                    android:textColor="#F0EAF7" />
 
                 <TextView
                     android:id="@+id/opacity_value"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:textColor="@color/accent"
-                    android:textSize="16sp"
+                    android:textColor="#C084FC"
+                    android:textSize="15sp"
                     android:textStyle="bold" />
             </LinearLayout>
 
             <TextView
                 style="@style/Body"
-                android:text="@string/opacity_help" />
+                android:layout_marginTop="5dp"
+                android:text="@string/opacity_help"
+                android:textColor="#A69EAF" />
 
             <SeekBar
                 android:id="@+id/opacity_seek"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
+                android:layout_marginTop="12dp"
                 android:max="100"
-                android:min="10" />
+                android:min="10"
+                android:progressTint="#A855F7"
+                android:thumbTint="#D8B4FE" />
         </LinearLayout>
-
-        <Button
-            android:id="@+id/btn_test_brave"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:backgroundTint="@color/accent"
-            android:text="Open floating window"
-            android:textColor="#FFFFFFFF" />
 
     </LinearLayout>
 </ScrollView>

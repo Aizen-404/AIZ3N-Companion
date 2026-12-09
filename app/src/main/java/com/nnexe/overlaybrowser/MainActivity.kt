@@ -69,7 +69,6 @@ class MainActivity : Activity() {
         }
 
         findViewById<Button>(R.id.btn_start).setOnClickListener { startOverlay() }
-        findViewById<Button>(R.id.btn_test_brave).setOnClickListener { startOverlay() }
         findViewById<Button>(R.id.btn_stop).setOnClickListener {
             OverlayService.stop(this)
         }
