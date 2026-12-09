@@ -4,19 +4,60 @@
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
-    
-    <!-- Terminal Outer Box -->
+
+    <!-- Premium rounded terminal frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M5.25,4.25
+            H18.75
+            C20.13,4.25 21,5.12 21,6.5
+            V17.5
+            C21,18.88 20.13,19.75 18.75,19.75
+            H5.25
+            C3.87,19.75 3,18.88 3,17.5
+            V6.5
+            C3,5.12 3.87,4.25 5.25,4.25 Z" />
+
+    <!-- Header separator -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:pathData="M3.5,8 H20.5" />
+
+    <!-- Header status indicators -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M20,4H4C2.89,4 2,4.9 2,6v12c0,1.1 0.89,2 2,2h16c1.1,0 2,-0.9 2,-2V6C22,4.9 21.1,4 20,4zM20,18H4V8h16V18z" />
-    
-    <!-- Command Prompt Arrow (>) -->
+        android:pathData="M6,6 H6.01" />
+
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M7.5,17l4.5,-4.5L7.5,8L6.09,9.41L9.17,12.5l-3.08,3.09L7.5,17z" />
-    
-    <!-- Underscore Cursor (_) -->
+        android:pathData="M8.5,6 H8.51" />
+
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M13,15h5v2h-5V15z" />
+        android:pathData="M11,6 H11.01" />
+
+    <!-- Command prompt -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M7.25,11 L10.25,13.5 L7.25,16" />
+
+    <!-- Cursor -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android.pathData="M13,16 H17" />
+
 </vector>
