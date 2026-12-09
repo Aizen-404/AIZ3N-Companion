@@ -142,48 +142,14 @@
                 android:min="10" />
         </LinearLayout>
 
-        <LinearLayout style="@style/Card">
+        <Button
+            android:id="@+id/btn_test_brave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="@color/accent"
+            android:text="Open floating window"
+            android:textColor="#FFFFFFFF" />
 
-            <TextView
-                style="@style/CardTitle"
-                android:text="@string/brave" />
-
-            <TextView
-                android:id="@+id/brave_status"
-                style="@style/Body" />
-
-            <TextView
-                android:id="@+id/freeform_status"
-                style="@style/Body" />
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal">
-
-                <Button
-                    android:id="@+id/btn_get_brave"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/brave_get" />
-
-                <Button
-                    android:id="@+id/btn_test_brave"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/brave_test" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <LinearLayout style="@style/Card">
-
-            <TextView
-                style="@style/CardTitle"
-                android:text="@string/tips" />
-
-            <TextView
-                style="@style/Body"
-                android:text="@string/tips_body" />
-        </LinearLayout>
     </LinearLayout>
 </ScrollView>
