@@ -9,9 +9,8 @@
         android:id="@+id/bubble_icon"
         android:layout_width="50dp"
         android:layout_height="50dp"
-        android:background="@drawable/bg_bubble"
         android:contentDescription="@string/restore"
-        android:padding="11dp"
+        android:padding="5dp"
         android:src="@drawable/ic_hacker_terminal"
         android:tint="#F4D9FF"
         android:elevation="8dp" />
