@@ -1,63 +1,81 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp"
-    android:height="24dp"
-    android:viewportWidth="24"
-    android:viewportHeight="24">
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
 
-    <!-- Premium rounded terminal frame -->
+    <!-- AIZ3N Elite Crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,9 L15,4 L21,7 L24,2 L27,7 L33,4 L30,9 L27,11 L21,11 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M19,12 H29 V13 H19 Z" />
+
+    <!-- Angular Elite Terminal Frame -->
     <path
         android:fillColor="#00000000"
         android:strokeColor="#FFFFFF"
         android:strokeWidth="1.8"
-        android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M5.25,4.25
-            H18.75
-            C20.13,4.25 21,5.12 21,6.5
-            V17.5
-            C21,18.88 20.13,19.75 18.75,19.75
-            H5.25
-            C3.87,19.75 3,18.88 3,17.5
-            V6.5
-            C3,5.12 3.87,4.25 5.25,4.25 Z" />
+        android:strokeLineCap="round"
+        android:pathData="M10,14
+            H17
+            L20,11.5
+            H28
+            L31,14
+            H38
+            L42,18
+            V29
+            L38,33
+            H10
+            L6,29
+            V18
+            Z" />
 
-    <!-- Header separator -->
+    <!-- Inner frame accents -->
     <path
         android:fillColor="#00000000"
         android:strokeColor="#FFFFFF"
-        android:strokeWidth="1.4"
-        android:strokeLineCap="round"
-        android:pathData="M3.5,8 H20.5" />
+        android:strokeWidth="1"
+        android:pathData="M11,16 H18 L20.5,14 H27.5 L30,16 H37 L40,19 V28 L37,31 H11 L8,28 V19 Z" />
 
-    <!-- Header status indicators -->
+    <!-- Command Prompt -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M6,6 H6.01" />
+        android:pathData="M15,19 L23,23.5 L15,28 L12.8,25.8 L18,23.5 L12.8,21.2 Z" />
 
+    <!-- Terminal Cursor -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M8.5,6 H8.51" />
+        android:pathData="M26,26 H34 V28 H26 Z" />
 
+    <!-- AIZ3N Wordmark: A -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M11,6 H11.01" />
+        android:pathData="M4,44 L6.2,38 H8 L10.2,44 H8.5 L7.1,40 L5.7,44 Z M5.5,42 H8.8 V43 H5.5 Z" />
 
-    <!-- Command prompt -->
+    <!-- I -->
     <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="1.8"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M7.25,11 L10.25,13.5 L7.25,16" />
+        android:fillColor="#FFFFFF"
+        android:pathData="M13,38 H17 V39.2 H15.6 V42.8 H17 V44 H13 V42.8 H14.4 V39.2 H13 Z" />
 
-    <!-- Cursor -->
+    <!-- Z -->
     <path
-        android:fillColor="#00000000"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="1.8"
-        android:strokeLineCap="round"
-        android.pathData="M13,16 H17" />
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,38 H26 V39.3 L22,42.7 H26 V44 H20 V42.7 L24,39.3 H20 Z" />
+
+    <!-- 3 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,38 H35 V39.2 L32.8,41 L35,42.8 V44 H29 V42.7 H33 L31,41 L33,39.3 H29 Z" />
+
+    <!-- N -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,44 V38 H39.5 L42,41.5 V38 H44 V44 H42.5 L40,40.5 V44 Z" />
 
 </vector>
