@@ -155,11 +155,11 @@ class OverlayService : Service(), FloatingWindow.Listener {
     companion object {
         private const val CHANNEL_ID = "overlay"
         private const val NOTIF_ID = 1
-        private const val ACTION_SHOW = "com.nnexe.overlaybrowser.SHOW"
-        private const val ACTION_TOGGLE = "com.nnexe.overlaybrowser.TOGGLE"
-        private const val ACTION_STOP_SELF = "com.nnexe.overlaybrowser.STOP"
-        private const val ACTION_REFRESH = "com.nnexe.overlaybrowser.REFRESH"
-        private const val EXTRA_URL = "url"
+        private const val ACTION_SHOW = "com.nnexe.overlaybrowser.AIZ3N_SHOW"
+        private const val ACTION_TOGGLE = "com.nnexe.overlaybrowser.AIZ3N_TOGGLE"
+        private const val ACTION_STOP_SELF = "com.nnexe.overlaybrowser.AIZ3N_STOP"
+        private const val ACTION_REFRESH = "com.nnexe.overlaybrowser.AIZ3N_REFRESH"
+        private const val EXTRA_URL = "initial_command"
 
         @Volatile
         var isRunning = false

@@ -51,15 +51,15 @@ class ConsolePanel(
         private const val MAX_LOG_LINES = 500
         private const val MAX_HISTORY = 50
 
-        private val C_BG = Color.rgb(11, 16, 24)
-        private val C_INPUT_BG = Color.rgb(17, 25, 37)
-        private val C_DIVIDER = Color.rgb(38, 51, 67)
-        private val C_TEXT = Color.rgb(215, 224, 234)
-        private val C_MUTED = Color.rgb(105, 121, 140)
-        private val C_PURPLE = Color.rgb(192, 132, 252)
+        private val C_BG = Color.rgb(9, 9, 16)
+        private val C_INPUT_BG = Color.rgb(21, 18, 31)
+        private val C_DIVIDER = Color.rgb(48, 36, 66)
+        private val C_TEXT = Color.rgb(241, 236, 250)
+        private val C_MUTED = Color.rgb(149, 139, 168)
+        private val C_PURPLE = Color.rgb(174, 105, 255)
         private val C_AMBER = Color.rgb(251, 191, 36)
-        private val C_GREEN = Color.rgb(85, 214, 162)
-        private val C_GREEN_DARK = Color.rgb(23, 107, 80)
+        private val C_GREEN = Color.rgb(155, 92, 255)
+        private val C_GREEN_DARK = Color.rgb(81, 32, 168)
         private val C_RED = Color.rgb(255, 107, 107)
         private val C_CYAN = Color.rgb(92, 214, 238)
     }
@@ -155,7 +155,7 @@ class ConsolePanel(
             text = SpannableStringBuilder().apply {
                 appendStyled("AIZ3N CORE", C_PURPLE, true)
                 append("\n")
-                appendStyled("Secure agent console initialized.", C_MUTED)
+                appendStyled("AIZ3N execution console initialized.", C_MUTED)
                 append("\n\n")
                 appendStyled("Waiting for agent connection...", C_AMBER)
             }
@@ -197,7 +197,7 @@ class ConsolePanel(
         }
 
         cmdInput = EditText(ctx).apply {
-            hint = "Enter command..."
+            hint = "Enter AIZ3N command..."
             setHintTextColor(C_MUTED)
             setTextColor(Color.WHITE)
             typeface = Typeface.MONOSPACE
@@ -255,7 +255,7 @@ class ConsolePanel(
         }
 
         val attach = TextView(ctx).apply {
-            text = "ATTACH"
+            text = "LOAD"
             gravity = Gravity.CENTER
             typeface = Typeface.create("sans-serif", Typeface.BOLD)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 10f)
@@ -266,7 +266,7 @@ class ConsolePanel(
         }
 
         val execute = TextView(ctx).apply {
-            text = "EXECUTE"
+            text = "RUN"
             gravity = Gravity.CENTER
             typeface = Typeface.create("sans-serif", Typeface.BOLD)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)

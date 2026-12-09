@@ -678,8 +678,8 @@ class FloatingWindow(
             ellipsize = TextUtils.TruncateAt.END
             typeface = Typeface.MONOSPACE
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 10f)
-            setText("WAITING FOR GAME")
-            setTextColor(C_AMBER)
+            setText("AIZ3N CORE  •  WAITING FOR AGENT")
+            setTextColor(C_PURPLE)
             setOnTouchListener(mover)
         }
 
@@ -891,6 +891,7 @@ class FloatingWindow(
         const val MENU_COPY = 3
         const val MENU_OPACITY = 4
         const val MENU_SETTINGS = 5
-        val C_AMBER = Color.rgb(251, 191, 36)
+        val C_AMBER = Color.rgb(174, 105, 255)
+        val C_PURPLE = Color.rgb(174, 105, 255)
     }
 }
