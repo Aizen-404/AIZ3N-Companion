@@ -144,14 +144,6 @@ class MainActivity : Activity() {
             }
         )
 
-        listOf(
-            R.id.brave_status,
-            R.id.freeform_status,
-            R.id.btn_get_brave
-        ).forEach { id ->
-            findViewById<View?>(id)?.visibility = View.GONE
-        }
-
         handlePickerIntent(intent)
     }
 
