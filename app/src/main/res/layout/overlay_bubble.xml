@@ -10,8 +10,7 @@
         android:layout_height="50dp"
         android:contentDescription="@string/restore"
         android:padding="5dp"
-        android:src="@drawable/ic_hacker_terminal"
-        android:tint="#F4D9FF"
+        android:src="@drawable/aiz3n_elite_icon"
         android:elevation="8dp" />
 
 </FrameLayout>
